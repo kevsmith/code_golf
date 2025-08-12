@@ -1,0 +1,1 @@
+﻿File.ReadLines(args[0]).ToList().ForEach(l=>Console.WriteLine(l.PadLeft(4,'0').Select((c,i)=>(c,i)).Aggregate("",(a,v)=>a+",M,MM,MMM,MMMM,MMMMM,,,,|,C,CC,CCC,CD,D,DC,DCC,DCCC,CM|,X,XX,XXX,XL,L,LX,LXX,LXXX,XC|,I,II,III,IV,V,VI,VII,VIII,IX".Split('|').Select(s=>s.Split(',')).ToArray()[v.i][v.c-'0'])));
