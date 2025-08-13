@@ -1,0 +1,21 @@
+{
+  "name": "code_golf",
+  "dependencies": {
+    "@types/node": "24.2.1"
+  },
+  "engines": {
+    "node": "24.5.0"
+  },
+  "volta": {
+    "node": "24.5.0"
+  },
+  "scripts": {
+    "test": "vitest",
+    "dev": "pnpm min && node ./main.mjs ./input.txt",
+    "start": "node ./main.mjs",
+    "min": "node ./min.mjs"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}
