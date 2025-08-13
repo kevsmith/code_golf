@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RomanNumbers", "RomanNumbers\RomanNumbers.csproj", "{04E6EE40-4E55-484A-9470-8114CE66D5A6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RomanNumbers_Tests", "RomanNumbers_Tests\RomanNumbers_Tests.csproj", "{BD117369-C26D-4456-BE0E-635A6CC49B6E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04E6EE40-4E55-484A-9470-8114CE66D5A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04E6EE40-4E55-484A-9470-8114CE66D5A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04E6EE40-4E55-484A-9470-8114CE66D5A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04E6EE40-4E55-484A-9470-8114CE66D5A6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BD117369-C26D-4456-BE0E-635A6CC49B6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD117369-C26D-4456-BE0E-635A6CC49B6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD117369-C26D-4456-BE0E-635A6CC49B6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD117369-C26D-4456-BE0E-635A6CC49B6E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

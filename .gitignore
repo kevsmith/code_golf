@@ -1,0 +1,10 @@
+**/.idea
+**/bin
+**/obj
+**/.DS_Store
+**/.vs
+**/*.DotSettings.user
+
+**.csproj.user
+
+**.orig
