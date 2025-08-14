@@ -82,3 +82,8 @@ if __name__ == "__main__":
 
 This repo contains a [sample file](https://github.com/kevsmith/code_golf/blob/main/input.txt) you can use for development.
 
+#### HOW TO RUN
+dotnet new console --use-program-main false
+Copy contents from TheFileLengthOfThisFileDoesntMatterAtAll.cs to Program.cs
+Delete TheFileLengthOfThisFileDoesntMatterAtAll.cs file
+dotnet run input.txt
